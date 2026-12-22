@@ -1,247 +1,207 @@
 ---
 name: Mochamad Ryan Hanafi
-description: A GitHub profile README handed over as a sealed meishi (business card).
+description: A GitHub profile README printed as an ukiyo-e travel series, フルスタック道中 (the Fullstack journey).
 colors:
-  vermilion-seal: "#D23B2A"
-  sumi: "#1A1A1A"
-  usuzumi: "rgba(26, 26, 26, 0.62)"
-  ink-rule: "rgba(26, 26, 26, 0.3)"
-  card-edge: "rgba(26, 26, 26, 0.1)"
-  card-stock: "#FBFBF9"
+  ai-prussian: "#1F3A6B"
+  ai-wave: "#2C5486"
+  ai-foam: "#A9BDD6"
+  beni: "#C8442F"
+  kiwara-straw: "#C9A44A"
+  matsu-pine: "#4F6B45"
+  matsu-shadow: "#2F4A2E"
+  kayu-wood: "#8A6A3B"
+  far-mountain: "#9DB0C6"
+  sumi-keyblock: "#2E2A26"
+  washi-margin: "#EEE5CF"
+  kertas-print: "#F4ECD9"
 typography:
   display:
     fontFamily: "Shippori Mincho, serif"
-    fontSize: "74px"
-    fontWeight: 600
-    letterSpacing: "-0.5px"
-  title:
-    fontFamily: "Zen Kaku Gothic New, sans-serif"
-    fontSize: "32px"
-    fontWeight: 500
-    letterSpacing: "0.5px"
-  headline-vertical:
-    fontFamily: "Zen Kaku Gothic New, sans-serif"
+    fontSize: "56px"
+    fontWeight: 800
+    letterSpacing: "-0.3px"
+  headline:
+    fontFamily: "Shippori Mincho, serif"
     fontSize: "34px"
-    fontWeight: 500
+    fontWeight: 800
+  title:
+    fontFamily: "Shippori Mincho, serif"
+    fontSize: "28px"
+    fontWeight: 800
   body:
     fontFamily: "Zen Kaku Gothic New, sans-serif"
-    fontSize: "25px"
+    fontSize: "26px"
     fontWeight: 500
     letterSpacing: "0.5px"
   label:
     fontFamily: "Zen Kaku Gothic New, sans-serif"
-    fontSize: "22px"
+    fontSize: "24px"
     fontWeight: 500
-    letterSpacing: "2px"
-  label-legend:
-    fontFamily: "Zen Kaku Gothic New, sans-serif"
-    fontSize: "21px"
-    fontWeight: 500
-    letterSpacing: "3px"
-  stamp:
-    fontFamily: "Zen Kaku Gothic New, sans-serif"
-    fontSize: "34px"
-    fontWeight: 700
     letterSpacing: "0.5px"
 rounded:
-  stamp: "6px"
-  hanko: "9px"
-  strip: "10px"
-  card: "12px"
-  full: "9999px"
+  sheet: "4px"
+  print: "0px"
 spacing:
-  bleed: "20px"
-  card-margin: "80px"
+  sheet-inset: "24px"
+  print-gutter: "28px"
+  frame-inset: "9px"
 components:
-  meishi-card:
-    backgroundColor: "{colors.card-stock}"
-    textColor: "{colors.sumi}"
-    rounded: "{rounded.card}"
-    width: "1200px"
-    height: "730px"
-  paper-strip:
-    backgroundColor: "{colors.card-stock}"
-    textColor: "{colors.sumi}"
-    rounded: "{rounded.strip}"
-    width: "1200px"
-    height: "262px"
-  hanko-seal:
-    textColor: "{colors.vermilion-seal}"
-    rounded: "{rounded.hanko}"
-    size: "138px"
-  seal-stamp-frontend:
-    backgroundColor: "{colors.vermilion-seal}"
-    textColor: "{colors.card-stock}"
-    typography: "{typography.stamp}"
-    rounded: "{rounded.stamp}"
-    width: "190px"
-    height: "84px"
-  seal-stamp-backend:
-    backgroundColor: "{colors.vermilion-seal}"
-    textColor: "{colors.card-stock}"
-    typography: "{typography.stamp}"
-    rounded: "{rounded.full}"
-    size: "112px"
-  seal-stamp-testing:
-    backgroundColor: "{colors.vermilion-seal}"
-    textColor: "{colors.card-stock}"
-    typography: "{typography.stamp}"
-    rounded: "{rounded.full}"
-    height: "92px"
+  washi-sheet:
+    backgroundColor: "{colors.washi-margin}"
+    rounded: "{rounded.sheet}"
+  print-frame:
+    backgroundColor: "{colors.kertas-print}"
+    rounded: "{rounded.print}"
+  name-cartouche:
+    backgroundColor: "{colors.kertas-print}"
+    textColor: "{colors.sumi-keyblock}"
+    typography: "{typography.display}"
+    rounded: "{rounded.print}"
+    width: "770px"
+    height: "172px"
+  title-tanzaku:
+    backgroundColor: "{colors.beni}"
+    textColor: "{colors.kertas-print}"
+    typography: "{typography.title}"
+    rounded: "{rounded.print}"
+    width: "64px"
+  station-tanzaku:
+    backgroundColor: "{colors.beni}"
+    textColor: "{colors.kertas-print}"
+    rounded: "{rounded.print}"
+    width: "40px"
+  station-label:
+    textColor: "{colors.sumi-keyblock}"
+    typography: "{typography.headline}"
 ---
 
 # Design System: Mochamad Ryan Hanafi
 
 ## Overview
 
-**Creative North Star: "The Sealed Meishi"**
+**Creative North Star: "The Fullstack Road Series"**
 
-The profile is a Japanese business card handed over with both hands. It is printed on bright card stock, uses sumi ink for everything the reader reads, and reserves vermilion for the ink of a carved seal. Each surface is a physical sheet with its own background, a hairline edge and a soft two-layer shadow. That lets the same asset look right on GitHub's light and dark pages without knowing which one it sits on.
+The profile is a set of woodblock prints from one travel series. The banner is the title print: a landscape with the name carved into a paper cartouche, a beni tanzaku that reads フルスタック道中 vertically, and travellers crossing an arched wooden bridge in the rain. The stack image is the next sheet in the series. It holds three station prints, Frontend, Backend and Testing, each with its own vertical station name and a carved label beneath. Every fact sits inside the picture as a printed object, not in a list beside it.
 
-Density is low and print-like: one serif name, one sentence-case role line, small print in the lower left and one seal. The second surface, the stack strip, is the same paper cut narrower. The technologies are stamped onto it as knocked-out seals, and each seal's shape carries meaning. Texture is quiet and real. The paper has a faint long-fibre noise and the seal ink has displacement and speckle. There are no gradients and no glows.
+The method is the woodblock's. Flat colour fields sit inside sumi keylines, and the only gradients are bokashi wipes (sky, water haze), which fade one ink into the paper. Prussian blue carries most of the surface, beni is spent on the tanzaku and one umbrella, and everything is printed on a warm washi sheet with a faint horizontal fibre grain. Two typefaces do all the lettering: a heavy Mincho as the carved voice and a quiet Gothic for small print.
 
-This world replaces a dark neon-synthwave banner. The owner pinned a Japanese theme and excluded militaristic imagery such as Rising Sun rays.
+This world replaces the earlier meishi & hanko card, and it also rejects the neon developer banner that came before that. It is not a copy of any existing print, and it has no rising-sun rays.
 
 **Key Characteristics:**
-- Bright card stock sheets with a hairline edge and a soft shadow, never a transparent background.
-- Two inks for print: sumi and usuzumi (sumi diluted to 62%). Vermilion is seal ink only.
-- Mincho for the name alone; Zen Kaku Gothic New for everything else.
-- Carved seals with ink speckle and a slight tilt; shape encodes meaning.
-- The whole system has one motion: the hanko settles once on load.
+- Every image is a washi sheet carrying one or more framed prints.
+- Flat fills inside sumi keylines; gradients only as bokashi.
+- One seigaiha unit builds all water and the stack sheet's base band.
+- Vertical katakana on beni tanzaku names each print.
+- Rain is the only motion, and it stops under reduced motion.
 
 ## Colors
 
-A two-ink print palette on card stock, with a single vermilion seal ink.
-
-All values are drawn inside SVGs embedded via `<img>`. The card supplies its own background, so contrast is measured against card stock, never against GitHub's page colour.
+A woodblock palette: Prussian blue dominant, one red, earth and pine tones, and two papers.
 
 ### Primary
-- **Vermilion Seal Ink** (`vermilion-seal`): used for the hanko strokes on the card and the solid fills of every stack stamp. Card-stock text knocked out of it reads at about 4.6:1, so stamp labels use weight 700 at stamp size.
+- **Ai, Prussian Blue** (ai-prussian): the bokashi sky of the title print, the haze at the foot of the water, and the shaded face of the peak. It is the colour of most of the banner.
+- **Wave Blue** (ai-wave) and **Foam Line** (ai-foam): the fill and the three ring lines of the seigaiha unit. They appear only inside that pattern.
+
+### Secondary
+- **Beni** (beni): the title tanzaku, the three station tanzaku, and one traveller's umbrella. Nothing else is red.
+
+### Tertiary
+- **Straw** (kiwara-straw): the travellers' straw hats and rain capes.
+- **Pine** (matsu-pine) and **Pine Shadow** (matsu-shadow): hills and pine-needle clusters.
+- **Wood** (kayu-wood): the bridge deck, island, checkpoint gate and fence.
+- **Far Mountain** (far-mountain): the most distant range, printed without a keyline so it recedes.
 
 ### Neutral
-- **Sumi** (`sumi`): every printed line, including the name, the role, the small-print values and the vertical heading. It also tints the paper fibre noise and both shadow layers.
-- **Usuzumi** (`usuzumi`): sumi at 62% opacity, used for secondary print. That covers the small-print keys (GitHub, Stack), the Japanese half of the role line and the layer legend. It reads at about 4.8:1 on card stock. It is an opacity of sumi, not a separate grey.
-- **Ink Rule** (`ink-rule`): the hairline rules under each stamp group that bracket a layer.
-- **Card Edge** (`card-edge`): the 1px inner stroke that gives every sheet a cut edge.
-- **Card Stock** (`card-stock`): the background of every sheet, and the knocked-out label colour inside stamps.
+- **Sumi Keyblock** (sumi-keyblock): every keyline, every carved letter, the travellers, the rain strokes, the sheet shadow and the fibre grain. Text is never pure black.
+- **Washi Margin** (washi-margin): the sheet that surrounds the prints.
+- **Print Paper** (kertas-print): the paper inside a print frame, the name cartouche, and the lettering reversed out of beni.
+
+Station skies carry their own bokashi colours, local to one print each: dawn (#D9774F to #E9A87E) for Frontend, night (#16203F to #3A4F84, deep seigaiha #1B2A50 / #5E77A6) for Backend, and rain grey (#4E5A68 to #8E99A0) for Testing. The umbrella traveller's figure carries two more scene colours: an indigo kimono and sleeve (#3E5680) with a print-paper obi, and a pale head (#E8D3B0). The Testing gate's door panels are a darker wood (#5B4428). They are scene colours, not system tokens.
 
 ### Named Rules
-**The Seal Ink Rule.** Vermilion appears only as seal ink, on the hanko and the stack stamps. It is never used for text on card, for rules, for links or for decoration.
+**The Single Red Rule.** Beni marks names (tanzaku) and one umbrella per scene. Never use it for rules, links, borders or emphasis.
 
-**The Two-Ink Rule.** Print uses sumi and usuzumi only. Secondary text is sumi at reduced opacity, never a new grey or a tinted colour.
+**The Bokashi-Only Gradient Rule.** A gradient is always one ink fading into paper or into itself, top to bottom. No multi-hue or decorative gradients.
 
 ## Typography
 
-**Display Font:** Shippori Mincho 600 (with serif)
-**Body Font:** Zen Kaku Gothic New 500 / 700 (with sans-serif)
+**Display Font:** Shippori Mincho 800 (with serif)
+**Body Font:** Zen Kaku Gothic New 500 (with sans-serif)
 
-**Character:** A calligraphic Mincho carries the name the way a printed card would. A clean Japanese gothic sets all the other text, in both Latin and Japanese.
-
-Sizes are in SVG user units on a 1240-wide viewBox. The banner renders at 680px, about 0.55x, so the name comes out near 41px. The stack strip renders at the width of the README column.
-
-Both families are embedded as subset base64 WOFF2 data URIs (SIL OFL 1.1). The subset holds Latin plus only the Japanese characters in use. Any new Japanese character needs a re-subset of the font, or it renders as an empty box.
+**Character:** The Mincho at its heaviest weight reads as letters cut into a block. The Gothic is the printer's small notation set beside it. Both are subset and embedded in each SVG as base64 WOFF2 under their real family names (SIL OFL), because GitHub's image proxy loads no external fonts.
 
 ### Hierarchy
-- **Display** (600, 74, tight -0.5 tracking): the name, used once, on the card.
-- **Title** (500, 32, 0.5 tracking, sentence case): the role line directly under the name ("Fullstack Developer · フルスタック開発者"). The Japanese half is usuzumi with 2 tracking. It is not set in caps and it does not sit above the name.
-- **Headline Vertical** (500, 34): the vertical 技術 heading at the left of the stack strip, separated from the stamps by a sumi rule at 20% opacity.
-- **Body** (500, 25, 0.5 tracking): small-print values (the handle and the stack summary).
-- **Label** (500, 22, 2 tracking, usuzumi): small-print keys in a fixed left column.
-- **Label Legend** (500, 21, 3 tracking, lowercase, usuzumi): layer names under the stamps.
-- **Stamp** (700, 34, 0.5 tracking, card stock): technology names knocked out of the seals.
+- **Display** (800, 56px, -0.3px): the name in the cartouche, used once.
+- **Headline** (800, 34px, centred): station names under each station print (Frontend, Backend, Testing).
+- **Title** (800, 28px, centred, one glyph per line): vertical katakana on the title tanzaku. Station tanzaku use the same treatment at 23px.
+- **Body** (500, 26px, 0.5px, sumi at 72% opacity, centred): the technologies under each station label.
+- **Label** (500, 24px, 0.5px): the role line in the cartouche. The Japanese gloss in that line drops to 65% opacity with 2px tracking.
 
 ### Named Rules
-**The One Mincho Rule.** Shippori Mincho is used for the name and nothing else. All other text is Zen Kaku Gothic New.
+**The Carved Voice Rule.** Names are set in the Mincho at 800 and nothing else. Facts and notes are set in the Gothic at 500. No third face and no other weights.
 
-**The Embedded Face Rule.** Fonts ship inside the SVG as subset data URIs. Never reference an external font, and never let display text fall back to system fonts.
+**The Vertical Name Rule.** Japanese names on tanzaku run vertically, one glyph per line, centred, with small kana (ッ) nudged up and right as in hand-set vertical type.
 
 ## Layout
 
-Each surface is a single sheet inside a 20-unit bleed that leaves room for the shadow. Text on the card hangs from an 80-unit left margin: the name starts at x 96, the role and small print at x 100. The hanko sits to the right of the name block, centred on it vertically. The small print is a two-column key/value block anchored at the bottom left.
+Each image is 1240px wide and scales to the README column through `width="100%"`. The washi sheet sits 16px in from the image edge, and the print frame sits 24px inside the sheet. The banner is one landscape print (1160×620 inside a 1240×700 image). The stack image is 1240×600 (sheet 1208×576). It holds three 360×300 station prints in a row with 28px gutters, a centred label pair under each (station name baseline 416, technologies 460), and a 72px seigaiha band at the sheet base (from y 516). The scenes are a dawn pine (Frontend), a moonlit row of kura storehouses (Backend), and a sekisho checkpoint gate with a wood palisade and a straw-caped traveller waiting in the rain (Testing).
 
-The stack strip runs its stamps left to right in layer order: frontend, backend, testing. Under each group sit an ink rule and a centred legend that bracket the layer.
+The title print composes in bands: bokashi sky over the top 300px, mountain ranges, a sumi waterline, seigaiha water below. The cartouche is anchored top-left and the tanzaku top-right; the bridge arcs across the lower half from left edge to the island on the right.
 
-The README itself adds no dividers, because GitHub's H2 headings already draw a rule.
+The README text runs in bilingual section headings (Japanese, a middle dot, then Indonesian), with each image centred at full width.
 
-**Responsive.** Each SVG has its own `@media (max-width: 480px)` block, which responds to the image's rendered width.
-- **On the card:** the role and the handle both grow to 42, and the handle shifts left into the key column. The key labels and the stack summary are hidden, since the stack strip already shows the stack.
-- **On the strip:** the legend grows to 40 with 1 tracking.
+**Phone adaptation.** Below a rendered width of 480px, an in-SVG media query enlarges small print so it survives the scale-down: role line 24px to 46px with the Japanese gloss hidden, station labels 34px to 48px, technology lines 26px to 46px. The station label group lifts 26px (translateY(-26px)) to clear the base band. A two-technology line breaks onto two lines: separate narrow-screen copies are shown and the single-line copy is hidden.
 
 ## Elevation & Depth
 
-Depth is physical: paper lying on the page. Each sheet has a hairline card-edge stroke and one composite shadow made of two sumi-tinted layers, a tight contact shadow plus a soft lift. Seals and text are flat ink with no shadow. Texture, not elevation, gives the material its feel. The paper has a long-fibre fractal noise at 5% alpha, and the seal ink has displacement plus speckled voids.
+Depth inside a print is pictorial only: overlapping flat planes, a far range without keylines, and bokashi haze. The one physical shadow is the washi sheet's, as if the print lies on a table.
 
 ### Shadow Vocabulary
-- **Sheet on page:** used on every card-stock sheet and nothing else.
-  - Contact layer: `0 1px 1px`, sumi at 0.18.
-  - Lift layer: `0 10px 12px`, sumi at 0.14 on the card, and `0 8px 10px` at 0.13 on the shorter strip.
+- **Sheet lift** (two stacked drop shadows in sumi: 0 1px 1px at 20%, then 0 10px 12px at 16%): under the washi sheet only, never on a print, cartouche or tanzaku.
 
 ### Named Rules
-**The Own Ground Rule.** Every surface is a card-stock sheet with an edge and a shadow. Nothing sits directly on GitHub's page colour, which is how one asset serves both themes.
-
-**The Flat Ink Rule.** Ink never lifts. Seals, rules and text stay flat on the paper; only the sheet casts a shadow.
+**The Paper On Table Rule.** Only the sheet casts a shadow. Everything printed on it is flat.
 
 ## Shapes
 
-The print stock is gently rounded: 12 on the card, 10 on the strip, with a hairline cut edge. The seals are carved.
-- **Hanko:** a 138-unit square frame (9 radius, 8 stroke), with the katakana drawn in 10-unit mitred strokes.
-- **Stamps:** solid vermilion, with the labels knocked out.
-
-Every seal sits slightly off true, between -4° and +2°, as a hand-pressed seal would.
-
-### Named Rules
-**The Shape Is Layer Rule.** A stamp's outline encodes its stack layer: rectangle (6 radius) for frontend, circle for backend, oval for testing. A new technology takes the shape of its layer; never pick a shape for looks.
+Prints, cartouches and tanzaku are square-cornered rectangles; only the washi sheet softens to a 4px corner. Every printed object is bounded by a sumi keyline (3px on the title print frame and cartouche, 2.5px on station frames and the title tanzaku, 2px on station tanzaku and scene shapes). The cartouche is double-framed: a 1.2px inner rule 9px inside the outer line. The title tanzaku carries a 1px paper-coloured inner rule at 70% opacity. Travellers are gestured silhouettes: legs and staff are tapered filled shapes, not uniform strokes. Natural forms (hills, pine clusters, hats, capes) are drawn as quadratic curves with round joins. The seigaiha unit is a 40×20 tile of overlapping circles with three concentric ring lines.
 
 ## Components
 
-### Meishi Card
-The signature surface: a 1200 x 730 sheet of card stock.
-- The name is set in display, with the role in sentence-case title directly beneath it.
-- The hanko sits to the right of the name.
-- Small print sits at the bottom left.
-- An email row is commented out in the source until the owner supplies an address.
+### Washi Sheet
+The ground of every image: washi margin, 4px corner, the sheet-lift shadow, and a fibre grain (horizontal fractal noise in sumi at about 7% alpha) laid over the sheet and again over each print at 80% opacity.
 
-### Hanko Seal
-The name seal ハナフィ, read right column first, then left, top to bottom. It is drawn in vermilion stroke through the ink filter and rotated -4°.
+### Print Frame
+A clipped rectangle of print paper with a bokashi sky, scene planes and a seigaiha water band under a 2px sumi waterline, closed by a sumi keyline. No radius.
 
-**Motion:** the seal is already visible on load and stamps in once.
-- Scale goes from 1.12 to 0.97 to 1.
-- Duration is 0.75s with `cubic-bezier(.16,1,.3,1)`, after a 0.45s delay.
-- Under `prefers-reduced-motion: reduce`, it does not move.
+### Name Cartouche
+Print paper, double sumi frame, the name in the display style and the role in the label style beneath. One per profile, in the title print only.
 
-### Paper Strip
-The same card stock cut to 1200 x 262. It holds the vertical heading, a hairline separator, the stamps and the layer legend.
+### Beni Tanzaku
+A narrow vertical beni strip with a sumi keyline and vertical katakana reversed in print paper. Title size 64px wide; station size 40px wide, with height fitted to the word.
 
-### Seal Stamps
-- **Style:** solid vermilion through the ink filter, which adds displacement plus speckled voids gathered to one side. The label is centred in card stock at weight 700.
-- **Shapes:** set by The Shape Is Layer Rule.
-  - Frontend rectangles: 190 x 84.
-  - Backend circle: radius 56.
-  - Testing ovals: 92 tall, with the width fitted to the label.
-- **State:** static. Stamps never animate.
+### Station Label
+Under each station print: the station name in the headline style, then its technologies in the body style.
 
-### Small Print
-Key/value rows. The key is a usuzumi label in a fixed column. The value is sumi body text starting at x 232. Rows are 46 units apart.
+### Seigaiha Band
+The single seigaiha unit used as water in every print (scaled 1.1 in the banner, 0.8 in stations) and as the 72px base band of the stack sheet. The Backend station recolours it with its night blues.
+
+### Rain
+Fine slanted sumi strokes (a 30×60 tile, 1.4px lines, rotated 14 degrees, 30% opacity) falling continuously over the title print: a linear 0.75s loop translating 60px. Under `prefers-reduced-motion: reduce` it stands still. The Testing station uses the same rain statically.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** put every surface on a card-stock sheet (#FBFBF9) with the card-edge hairline and the two-layer sheet shadow.
-- **Do** keep vermilion (#D23B2A) to seal ink: the hanko and the stack stamps.
-- **Do** write secondary print as sumi at 62% opacity, not a new grey.
-- **Do** set the role as a sentence-case Zen Kaku Gothic line directly beneath the name.
-- **Do** tilt each seal slightly (between -4° and +2°) and run it through the ink filter.
-- **Do** choose a stamp's shape by its layer: rectangle for frontend, circle for backend, oval for testing.
-- **Do** embed fonts as subset WOFF2 data URIs, and re-subset them when adding Japanese characters.
-- **Do** give each SVG a `@media (max-width: 480px)` block that enlarges what matters and hides what another surface already says.
-- **Do** honour `prefers-reduced-motion`, and keep the hanko settle as the only motion.
+- **Do** bound every printed shape with a sumi keyline and fill it flat.
+- **Do** build all water from the one seigaiha unit, recoloured only for a night scene.
+- **Do** give each new print its own beni tanzaku with a vertical katakana name and a centred Mincho label beneath.
+- **Do** embed subset fonts in every SVG and keep the 480px media query that enlarges small print.
+- **Do** keep text in sumi or print paper, never pure black or white.
 
 ### Don't:
-- **Don't** use Shippori Mincho for anything but the name.
-- **Don't** set text in vermilion on card stock, or use vermilion for rules, links or accents.
-- **Don't** put a tracked caption or eyebrow above the name, and don't set the role in tracked caps.
-- **Don't** add shadows, glows or gradients to seals, text or rules.
-- **Don't** leave an asset on a transparent background that depends on GitHub's theme colour.
-- **Don't** use Rising Sun rays or other militaristic imagery.
-- **Don't** invent katakana or kanji readings of names the owner has not approved.
-- **Don't** add divider images between README sections, because GitHub's H2 rule already separates them.
+- **Don't** use beni anywhere but tanzaku and one umbrella.
+- **Don't** add gradients that are not a single-ink bokashi.
+- **Don't** add a second animation; rain is the only motion and must stop under reduced motion.
+- **Don't** shadow anything but the washi sheet.
+- **Don't** use rising-sun rays or reproduce an existing print.
+- **Don't** return to the meishi & hanko card or a neon developer banner.

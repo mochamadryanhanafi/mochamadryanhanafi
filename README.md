@@ -1,17 +1,18 @@
 <!--
   CATATAN (komentar ini tidak tampil di GitHub)
 
-  - Teks kartu nama ada di assets/banner.svg (cari "GANTI DI SINI").
-    Untuk menambah email di kartu, hapus tanda komentar baris Email di file itu.
-  - Label teknologi ada di assets/stack.svg. Bentuk stempel menandai lapisan:
-    persegi = frontend, lingkaran = backend, oval = testing.
+  - Nama dan peran di cetakan banner ada di assets/banner.svg:
+    cari class="nama" dan class="peran" (lihat komentar "GANTI DI SINI").
+  - Label teknologi tiap stasiun ada di assets/stack.svg: cari class="tek".
+    Label Testing punya dua versi: class="tek satu" (layar lebar) dan
+    class="tek dua" (dua baris untuk ponsel). Ubah keduanya.
   - Bagian yang masih kosong (kerjaan saat ini, email, LinkedIn, website)
     disembunyikan dalam blok komentar HTML. Isi teksnya, lalu hapus
     tanda pembuka dan penutup komentarnya supaya tampil.
 -->
 
 <p align="center">
-  <img src="./assets/banner.svg" alt="Kartu nama: Mochamad Ryan Hanafi, Fullstack Developer. GitHub: github.com/mochamadryanhanafi. Stack: Astro, Svelte, Go, Playwright, Vitest." width="680">
+  <img src="./assets/banner.svg" alt="Cetakan ukiyo-e フルスタック道中 (Perjalanan Fullstack): Mochamad Ryan Hanafi, Fullstack Developer. Tiga pengembara menyeberangi jembatan kayu di bawah hujan." width="100%">
 </p>
 
 ## 自己紹介 · Tentang saya
@@ -29,7 +30,7 @@ Halo, saya **Mochamad Ryan Hanafi**, fullstack developer yang bekerja dari front
 
 ## 技術 · Stack
 
-<img src="./assets/stack.svg" alt="Frontend: Astro, Svelte. Backend: Go. Testing: Playwright, Vitest." width="100%">
+<img src="./assets/stack.svg" alt="Tiga cetakan stasiun: Frontend (Astro, Svelte), Backend (Go), Testing (Playwright, Vitest)." width="100%">
 
 ## 連絡先 · Kontak
 
