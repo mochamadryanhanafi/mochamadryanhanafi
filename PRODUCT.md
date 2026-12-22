@@ -22,11 +22,11 @@ A personal profile: the differentiator is the person's own work and identity, no
 
 - Rendered by GitHub's README renderer on github.com, in both GitHub light and dark themes, at a content column of roughly 830–1010 px on desktop and scaled down on mobile (GitHub app and mobile web).
 - Images are embedded with `<img>`; SVGs are sanitized: no JavaScript, no external fonts or remote images, links inside images do not work. SMIL/CSS animation inside the SVG does run.
-- Text inside the SVGs renders with the **viewer's** system fonts; there is no webfont loading.
+- External fonts cannot load inside an `<img>` SVG, so the SVGs embed **subset WOFF2 fonts as base64 data URIs** (Shippori Mincho, Zen Kaku Gothic New; SIL OFL). Keep them embedded; removing them drops the text to the viewer's system fonts and can turn Japanese characters into empty boxes.
 
 ## Capabilities and Constraints
 
-- Files: `README.md`, `assets/banner.svg`, `assets/stack.svg`; README also references `assets/divider.svg` (not yet created) and a 3D contribution calendar under `profile-3d-contrib/` produced by a GitHub Action (not yet set up).
+- Files: `README.md`, `assets/banner.svg`, `assets/stack.svg`. No 3D contribution calendar is referenced; GitHub's native contribution graph already shows below the README.
 - Stack shown: Astro, Svelte (frontend), Go (backend), Playwright, Vitest (testing). Confirmed indirectly via role answer "Fullstack developer"; open to correction.
 - Undecided: contact details (email, LinkedIn, website), current focus/projects list, intro sentence. These stay as placeholders until supplied; never invent them.
 

@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T08:16:24Z",
+  "title": "Design System: Mochamad Ryan Hanafi",
+  "extensions": {
+    "colorMeta": {
+      "vermilion-seal": {
+        "role": "primary",
+        "displayName": "Vermilion Seal Ink",
+        "canonical": "#D23B2A",
+        "tonalRamp": [
+          "#3A0F0A",
+          "#5E1810",
+          "#862318",
+          "#AD2E21",
+          "#D23B2A",
+          "#E2674F",
+          "#EEA08C",
+          "#F8D9CF"
+        ]
+      },
+      "sumi": {
+        "role": "neutral",
+        "displayName": "Sumi",
+        "canonical": "#1A1A1A",
+        "tonalRamp": [
+          "#0D0D0D",
+          "#1A1A1A",
+          "#333333",
+          "#4D4D4D",
+          "#707070",
+          "#999999",
+          "#C7C7C5",
+          "#EDEDEB"
+        ]
+      },
+      "usuzumi": {
+        "role": "neutral",
+        "displayName": "Usuzumi",
+        "canonical": "rgba(26, 26, 26, 0.62)",
+        "note": "Sumi at 62% opacity; renders near #707070 on card stock.",
+        "tonalRamp": [
+          "#1A1A1A",
+          "#333333",
+          "#4D4D4D",
+          "#5E5E5D",
+          "#707070",
+          "#8C8C8B",
+          "#B4B4B2",
+          "#DCDCDA"
+        ]
+      },
+      "ink-rule": {
+        "role": "neutral",
+        "displayName": "Ink Rule",
+        "canonical": "rgba(26, 26, 26, 0.3)",
+        "tonalRamp": [
+          "#4D4D4D",
+          "#6B6B6A",
+          "#8A8A89",
+          "#A6A6A4",
+          "#B7B7B5",
+          "#C9C9C7",
+          "#DCDCDA",
+          "#EDEDEB"
+        ]
+      },
+      "card-edge": {
+        "role": "neutral",
+        "displayName": "Card Edge",
+        "canonical": "rgba(26, 26, 26, 0.1)",
+        "tonalRamp": [
+          "#A6A6A4",
+          "#B7B7B5",
+          "#C9C9C7",
+          "#D6D6D4",
+          "#E4E4E2",
+          "#EDEDEB",
+          "#F4F4F2",
+          "#FBFBF9"
+        ]
+      },
+      "card-stock": {
+        "role": "neutral",
+        "displayName": "Card Stock",
+        "canonical": "#FBFBF9",
+        "tonalRamp": [
+          "#3B3B38",
+          "#5C5C58",
+          "#80807B",
+          "#A3A39E",
+          "#C6C6C0",
+          "#E2E2DD",
+          "#F2F2EF",
+          "#FBFBF9"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name, once, on the meishi card. Shippori Mincho 600."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Sentence-case role line directly beneath the name; Japanese half in usuzumi with 2 tracking."
+      },
+      "headline-vertical": {
+        "displayName": "Headline Vertical",
+        "purpose": "Vertical 技術 heading at the left of the stack strip."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Small-print values: handle and stack summary."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Small-print keys in usuzumi, fixed left column."
+      },
+      "label-legend": {
+        "displayName": "Label Legend",
+        "purpose": "Lowercase layer names under the stamps, in usuzumi."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Technology names knocked out of vermilion seals, card-stock colour."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet-card",
+        "value": "0 1px 1px rgba(26,26,26,0.18), 0 10px 12px rgba(26,26,26,0.14)",
+        "purpose": "Meishi card on the page (SVG feDropShadow pair)."
+      },
+      {
+        "name": "sheet-strip",
+        "value": "0 1px 1px rgba(26,26,26,0.18), 0 8px 10px rgba(26,26,26,0.13)",
+        "purpose": "Shorter paper strip on the page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "hanko-settle",
+        "value": "transform scale 1.12 -> 0.97 -> 1, 0.75s cubic-bezier(.16,1,.3,1), 0.45s delay, fill backwards",
+        "purpose": "The only motion: the hanko stamps in once on load from a visible state. Disabled under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "480px",
+        "note": "max-width media query inside each SVG, measured against the image's rendered width."
+      }
+    ],
+    "textures": [
+      {
+        "name": "paper-fibre",
+        "value": "feTurbulence fractalNoise baseFrequency 0.7 0.06, 2 octaves, sumi at 5% alpha",
+        "purpose": "Long-fibre grain on every sheet."
+      },
+      {
+        "name": "seal-ink",
+        "value": "feDisplacementMap scale 3-3.5 on fractalNoise 0.06, plus speckle voids from fractalNoise 0.22",
+        "purpose": "Carved, hand-pressed edge and ink gaps on every seal."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Meishi Card",
+      "kind": "card",
+      "refersTo": "meishi-card",
+      "description": "Signature surface: name in Mincho, sentence-case role beneath, hanko right, small print bottom-left.",
+      "html": "<div class=\"ds-meishi\"><div class=\"ds-meishi-name\">Mochamad Ryan Hanafi</div><div class=\"ds-meishi-role\">Fullstack Developer<span> · フルスタック開発者</span></div><div class=\"ds-meishi-hanko\" aria-hidden=\"true\">ハナ<br>フィ</div><dl class=\"ds-meishi-print\"><dt>GitHub</dt><dd>github.com/username</dd></dl></div>",
+      "css": ".ds-meishi{position:relative;width:440px;height:270px;padding:0 30px;box-sizing:border-box;background:#FBFBF9;color:#1A1A1A;border-radius:12px;box-shadow:0 1px 1px rgba(26,26,26,.18),0 10px 12px rgba(26,26,26,.14),inset 0 0 0 1px rgba(26,26,26,.1);font-family:'Zen Kaku Gothic New',sans-serif}.ds-meishi-name{position:absolute;left:30px;top:88px;font:600 27px 'Shippori Mincho',serif;letter-spacing:-.2px}.ds-meishi-role{position:absolute;left:31px;top:128px;font-weight:500;font-size:12px;letter-spacing:.2px}.ds-meishi-role span{opacity:.62;letter-spacing:.7px}.ds-meishi-hanko{position:absolute;right:30px;top:92px;width:50px;height:50px;border:3px solid #D23B2A;border-radius:3px;color:#D23B2A;font:700 15px/22px 'Zen Kaku Gothic New',sans-serif;text-align:center;writing-mode:vertical-rl;transform:rotate(-4deg)}.ds-meishi-print{position:absolute;left:31px;bottom:24px;margin:0;display:grid;grid-template-columns:48px auto;font-size:9px;font-weight:500}.ds-meishi-print dt{opacity:.62;letter-spacing:.7px}.ds-meishi-print dd{margin:0;letter-spacing:.2px}"
+    },
+    {
+      "name": "Hanko Seal",
+      "kind": "custom",
+      "refersTo": "hanko-seal",
+      "description": "Vermilion name seal, tilted -4deg; stamps in once on load, still under reduced motion.",
+      "html": "<div class=\"ds-hanko\" aria-hidden=\"true\">ハナ<br>フィ</div>",
+      "css": ".ds-hanko{width:92px;height:92px;box-sizing:border-box;border:5px solid #D23B2A;border-radius:6px;color:#D23B2A;font:700 30px/40px 'Zen Kaku Gothic New',sans-serif;text-align:center;writing-mode:vertical-rl;transform:rotate(-4deg);animation:ds-hanko-cap .75s cubic-bezier(.16,1,.3,1) .45s backwards}@keyframes ds-hanko-cap{0%{transform:rotate(-4deg) scale(1.12)}55%{transform:rotate(-4deg) scale(.97)}100%{transform:rotate(-4deg) scale(1)}}@media (prefers-reduced-motion:reduce){.ds-hanko{animation:none}}"
+    },
+    {
+      "name": "Frontend Stamp",
+      "kind": "chip",
+      "refersTo": "seal-stamp-frontend",
+      "description": "Rectangle seal: frontend technologies.",
+      "html": "<span class=\"ds-stamp ds-stamp-front\">Astro</span>",
+      "css": ".ds-stamp{display:inline-flex;align-items:center;justify-content:center;background:#D23B2A;color:#FBFBF9;font:700 17px 'Zen Kaku Gothic New',sans-serif;letter-spacing:.25px}.ds-stamp-front{width:95px;height:42px;border-radius:3px;transform:rotate(-2deg)}"
+    },
+    {
+      "name": "Backend Stamp",
+      "kind": "chip",
+      "refersTo": "seal-stamp-backend",
+      "description": "Circle seal: backend technologies.",
+      "html": "<span class=\"ds-stamp ds-stamp-back\">Go</span>",
+      "css": ".ds-stamp{display:inline-flex;align-items:center;justify-content:center;background:#D23B2A;color:#FBFBF9;font:700 17px 'Zen Kaku Gothic New',sans-serif;letter-spacing:.25px}.ds-stamp-back{width:56px;height:56px;border-radius:9999px;transform:rotate(-3deg)}"
+    },
+    {
+      "name": "Testing Stamp",
+      "kind": "chip",
+      "refersTo": "seal-stamp-testing",
+      "description": "Oval seal: testing technologies; width fits the label.",
+      "html": "<span class=\"ds-stamp ds-stamp-test\">Playwright</span>",
+      "css": ".ds-stamp{display:inline-flex;align-items:center;justify-content:center;background:#D23B2A;color:#FBFBF9;font:700 17px 'Zen Kaku Gothic New',sans-serif;letter-spacing:.25px}.ds-stamp-test{height:46px;padding:0 22px;border-radius:50%;transform:rotate(2deg)}"
+    },
+    {
+      "name": "Paper Strip",
+      "kind": "card",
+      "refersTo": "paper-strip",
+      "description": "Narrow card-stock sheet: vertical heading, hairline, stamps, layer legend.",
+      "html": "<div class=\"ds-strip\"><div class=\"ds-strip-head\">技術</div><div class=\"ds-strip-group\"><span class=\"ds-strip-seal\">Svelte</span><span class=\"ds-strip-legend\">frontend</span></div></div>",
+      "css": ".ds-strip{display:flex;align-items:center;gap:24px;width:440px;height:96px;padding:0 24px;box-sizing:border-box;background:#FBFBF9;color:#1A1A1A;border-radius:10px;box-shadow:0 1px 1px rgba(26,26,26,.18),0 8px 10px rgba(26,26,26,.13),inset 0 0 0 1px rgba(26,26,26,.1);font-family:'Zen Kaku Gothic New',sans-serif}.ds-strip-head{writing-mode:vertical-rl;font-weight:500;font-size:15px;padding-right:18px;border-right:1px solid rgba(26,26,26,.2)}.ds-strip-group{display:flex;flex-direction:column;align-items:center;gap:8px}.ds-strip-seal{display:inline-flex;align-items:center;justify-content:center;width:84px;height:36px;background:#D23B2A;color:#FBFBF9;font-weight:700;font-size:15px;border-radius:3px;transform:rotate(1.5deg)}.ds-strip-legend{width:100%;text-align:center;border-top:1px solid rgba(26,26,26,.3);padding-top:6px;font-weight:500;font-size:9px;letter-spacing:1.3px;color:rgba(26,26,26,.62)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sealed Meishi",
+    "overview": "The profile is a Japanese business card handed over with both hands. It is printed on bright card stock, uses sumi ink for everything the reader reads, and reserves vermilion for the ink of a carved seal. Each surface is a physical sheet with its own background, a hairline edge and a soft two-layer shadow. That lets the same asset look right on GitHub's light and dark pages without knowing which one it sits on.\n\nDensity is low and print-like: one serif name, one sentence-case role line, small print in the lower left and one seal. The second surface, the stack strip, is the same paper cut narrower. The technologies are stamped onto it as knocked-out seals, and each seal's shape carries meaning. Texture is quiet and real. The paper has a faint long-fibre noise and the seal ink has displacement and speckle. There are no gradients and no glows.\n\nThis world replaces a dark neon-synthwave banner. The owner pinned a Japanese theme and excluded militaristic imagery such as Rising Sun rays.",
+    "keyCharacteristics": [
+      "Bright card stock sheets with a hairline edge and a soft shadow, never a transparent background.",
+      "Two inks for print: sumi and usuzumi (sumi diluted to 62%). Vermilion is seal ink only.",
+      "Mincho for the name alone; Zen Kaku Gothic New for everything else.",
+      "Carved seals with ink speckle and a slight tilt; shape encodes meaning.",
+      "The whole system has one motion: the hanko settles once on load."
+    ],
+    "rules": [
+      {
+        "name": "The Seal Ink Rule",
+        "body": "Vermilion appears only as seal ink, on the hanko and the stack stamps. It is never used for text on card, for rules, for links or for decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Ink Rule",
+        "body": "Print uses sumi and usuzumi only. Secondary text is sumi at reduced opacity, never a new grey or a tinted colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Mincho Rule",
+        "body": "Shippori Mincho is used for the name and nothing else. All other text is Zen Kaku Gothic New.",
+        "section": "typography"
+      },
+      {
+        "name": "The Embedded Face Rule",
+        "body": "Fonts ship inside the SVG as subset data URIs. Never reference an external font, and never let display text fall back to system fonts.",
+        "section": "typography"
+      },
+      {
+        "name": "The Own Ground Rule",
+        "body": "Every surface is a card-stock sheet with an edge and a shadow. Nothing sits directly on GitHub's page colour, which is how one asset serves both themes.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Flat Ink Rule",
+        "body": "Ink never lifts. Seals, rules and text stay flat on the paper; only the sheet casts a shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Shape Is Layer Rule",
+        "body": "A stamp's outline encodes its stack layer: rectangle (6 radius) for frontend, circle for backend, oval for testing. A new technology takes the shape of its layer; never pick a shape for looks.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do put every surface on a card-stock sheet (#FBFBF9) with the card-edge hairline and the two-layer sheet shadow.",
+      "Do keep vermilion (#D23B2A) to seal ink: the hanko and the stack stamps.",
+      "Do write secondary print as sumi at 62% opacity, not a new grey.",
+      "Do set the role as a sentence-case Zen Kaku Gothic line directly beneath the name.",
+      "Do tilt each seal slightly (between -4° and +2°) and run it through the ink filter.",
+      "Do choose a stamp's shape by its layer: rectangle for frontend, circle for backend, oval for testing.",
+      "Do embed fonts as subset WOFF2 data URIs, and re-subset them when adding Japanese characters.",
+      "Do give each SVG a `@media (max-width: 480px)` block that enlarges what matters and hides what another surface already says.",
+      "Do honour `prefers-reduced-motion`, and keep the hanko settle as the only motion."
+    ],
+    "donts": [
+      "Don't use Shippori Mincho for anything but the name.",
+      "Don't set text in vermilion on card stock, or use vermilion for rules, links or accents.",
+      "Don't put a tracked caption or eyebrow above the name, and don't set the role in tracked caps.",
+      "Don't add shadows, glows or gradients to seals, text or rules.",
+      "Don't leave an asset on a transparent background that depends on GitHub's theme colour.",
+      "Don't use Rising Sun rays or other militaristic imagery.",
+      "Don't invent katakana or kanji readings of names the owner has not approved.",
+      "Don't add divider images between README sections, because GitHub's H2 rule already separates them."
+    ]
+  }
+}

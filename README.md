@@ -14,8 +14,6 @@
 
 Halo, saya **Mochamad Ryan Hanafi**, fullstack developer. [Satu kalimat tentang apa yang Anda bangun dan untuk siapa.]
 
-<img src="./assets/divider.svg" alt="" width="100%">
-
 ## Yang sedang saya kerjakan
 
 - [Project atau fokus utama saat ini]
@@ -25,8 +23,6 @@ Halo, saya **Mochamad Ryan Hanafi**, fullstack developer. [Satu kalimat tentang 
 ## Stack
 
 <img src="./assets/stack.svg" alt="Frontend: Astro, Svelte. Backend: Go. Testing: Playwright, Vitest." width="100%">
-
-<img src="./assets/divider.svg" alt="" width="100%">
 
 ## Kontak
 
